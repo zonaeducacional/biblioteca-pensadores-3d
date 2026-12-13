@@ -1,0 +1,86 @@
+{
+  "generatedAt": "2026-12-13T20:04:57.641Z",
+  "totalBooks": 11,
+  "totalPages": 2540,
+  "totalOriginalBytes": 279339294,
+  "totalOptimizedBytes": 245730457,
+  "books": [
+    {
+      "slug": "marx-sociologia",
+      "pages": 219,
+      "originalBytes": 29459923,
+      "optimizedBytes": 27258455,
+      "ocrSampleChars": 52392
+    },
+    {
+      "slug": "marx-engels-historia",
+      "pages": 520,
+      "originalBytes": 40563697,
+      "optimizedBytes": 40563697,
+      "ocrSampleChars": 23103
+    },
+    {
+      "slug": "engels-politica",
+      "pages": 239,
+      "originalBytes": 23365279,
+      "optimizedBytes": 23365279,
+      "ocrSampleChars": 15925
+    },
+    {
+      "slug": "lenin-politica",
+      "pages": 194,
+      "originalBytes": 42483624,
+      "optimizedBytes": 19816196,
+      "ocrSampleChars": 24621
+    },
+    {
+      "slug": "trotski-politica",
+      "pages": 235,
+      "originalBytes": 23871852,
+      "optimizedBytes": 23597063,
+      "ocrSampleChars": 28800
+    },
+    {
+      "slug": "lukacs-sociologia",
+      "pages": 213,
+      "originalBytes": 29769852,
+      "optimizedBytes": 28092211,
+      "ocrSampleChars": 16444
+    },
+    {
+      "slug": "habermas-sociologia",
+      "pages": 216,
+      "originalBytes": 28045101,
+      "optimizedBytes": 25235151,
+      "ocrSampleChars": 26206
+    },
+    {
+      "slug": "bourdieu-sociologia",
+      "pages": 97,
+      "originalBytes": 5992247,
+      "optimizedBytes": 5992247,
+      "ocrSampleChars": 62314
+    },
+    {
+      "slug": "poulantzas-sociologia",
+      "pages": 179,
+      "originalBytes": 7183880,
+      "optimizedBytes": 7183880,
+      "ocrSampleChars": 48266
+    },
+    {
+      "slug": "che-guevara-politica",
+      "pages": 219,
+      "originalBytes": 25796201,
+      "optimizedBytes": 23094819,
+      "ocrSampleChars": 27913
+    },
+    {
+      "slug": "ho-chi-minh-politica",
+      "pages": 209,
+      "originalBytes": 22807638,
+      "optimizedBytes": 21531459,
+      "ocrSampleChars": 27630
+    }
+  ]
+}

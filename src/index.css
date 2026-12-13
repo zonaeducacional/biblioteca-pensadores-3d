@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #f5efe6;
+    --surface-glass: rgba(255, 250, 243, 0.8);
+    --surface-border: rgba(140, 90, 50, 0.2);
+    --text-primary: #241c15;
+    --text-muted: #6c5847;
+    --accent-warm: #b87d3b;
+  }
+
+  .dark {
+    --bg-canvas: #120e0b;
+    --surface-glass: rgba(28, 21, 16, 0.8);
+    --surface-border: rgba(232, 168, 90, 0.22);
+    --text-primary: #f3eae0;
+    --text-muted: #c2b09e;
+    --accent-warm: #e8a85a;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    transition: background-color 350ms ease, color 350ms ease;
+  }
+}
+
+.glass-panel {
+  background: var(--surface-glass);
+  border: 1px solid var(--surface-border);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 90, 50, 0.32);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(232, 168, 90, 0.28);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 125, 59, 0.55);
+}
+
+/* PDF Visual Comfort Filters */
+.pdf-filter-original {
+  filter: none;
+}
+
+.pdf-filter-sepia {
+  filter: sepia(0.32) contrast(0.96) brightness(0.96) saturate(0.92);
+}
+
+.pdf-filter-night {
+  filter: invert(0.9) hue-rotate(180deg) sepia(0.18) brightness(0.92) contrast(0.95);
+}
